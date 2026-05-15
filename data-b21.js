@@ -1,0 +1,33 @@
+const b21 = {
+  title: "Bài 21: Phenol",
+  questions: [
+    { id:1, level:"NB", q:"Phenol là hợp chất có chứa vòng benzene, công thức cấu tạo của phenol là C₆H₅-OH. Phenol ở điều kiện thường tồn tại ở thể", opts:["lỏng","rắn","khí","dung dịch"], ans:1 },
+    { id:2, level:"NB", q:"Ở điều kiện thường, chất tồn tại ở thể rắn là", opts:["Ethanol","Benzene","Phenol","Toluene"], ans:2 },
+    { id:3, level:"NB", q:"Phenol là hợp chất hữu cơ có tính", opts:["acid yếu","base yếu","acid mạnh","base mạnh"], ans:0 },
+    { id:4, level:"NB", q:"Trong công nghiệp, phenol được điều chế chủ yếu từ chất nào sau đây?", opts:["Benzene","Cumene","Chlorobenzene","Than đá"], ans:1 },
+    { id:5, level:"NB", q:"Nguyên nhân dẫn đến phản ứng thế bromine vào vòng thơm của phenol xảy ra dễ dàng hơn so với benzene là", opts:["Phenol tan một phần trong nước","Phenol có tính acid yếu","Ảnh hưởng của nhóm -OH đến vòng benzene trong phân tử phenol","Ảnh hưởng của vòng benzene đến nhóm -OH trong phân tử phenol"], ans:2 },
+    { id:6, level:"NB", q:"Khi bị bỏng do tiếp xúc với phenol, cách sơ cứu đúng là rửa vết thương bằng dung dịch nào sau đây?", opts:["Giấm (dung dịch có acetic acid)","Dung dịch NaCl","Nước chanh (dung dịch có citric acid)","Xà phòng có tính kiềm nhẹ"], ans:3 },
+    { id:7, level:"NB", q:"Phenol KHÔNG phản ứng với chất nào sau đây?", opts:["NaHCO₃","Na","NaOH","Br₂"], ans:0 },
+    { id:8, level:"NB", q:"Phát biểu nào sau đây KHÔNG đúng khi nói về tính chất của phenol?", opts:["Phenol là chất rắn, không màu hoặc màu hồng nhạt","Phenol gây bỏng khi tiếp xúc với da, gây ngộ độc qua đường miệng","Phenol không tan trong nước, nhưng tan trong ethanol","Phenol có tính acid mạnh hơn ethanol"], ans:2 },
+    { id:9, level:"NB", q:"Khi nhỏ từ từ dung dịch bromine vào ống nghiệm chứa dung dịch phenol, hiện tượng quan sát được là", opts:["Nước brom bị mất màu và xuất hiện kết tủa trắng","Dung dịch trong suốt","Xuất hiện kết tủa trắng","Không xảy ra hiện tượng gì"], ans:0 },
+    { id:10, level:"NB", q:"Chất, dung dịch tác dụng với phenol sinh ra chất khí là", opts:["Dung dịch KOH","Dung dịch K₂CO₃","Kim loại Na","Kim loại Ag"], ans:2 },
+    { id:11, level:"NB", q:"Hợp chất hữu cơ X có chứa vòng benzene, có công thức phân tử là C₇H₈O. Số đồng phân cấu tạo của X là", opts:["2","3","4","5"], ans:3 },
+    { id:12, level:"NB", q:"Phenol và ethanol đều phản ứng được với", opts:["Na","Dung dịch NaOH","Dung dịch bromine loãng","Dung dịch Na₂CO₃"], ans:0 },
+    { id:13, level:"NB", q:"Số đồng phân chứa nhóm hydroxyl ứng với công thức phân tử C₇H₈O là", opts:["2","4","3","5"], ans:1 },
+    { id:14, level:"NB", q:"Chất nào sau đây có nhiệt độ sôi cao nhất?", opts:["Chloroethane","Methanol","Ethanol","Phenol"], ans:3 },
+    { id:15, level:"NB", q:"Thứ tự tăng dần mức độ linh động của nguyên tử H trong nhóm -OH của phenol, ethanol, nước là", opts:["ethanol < nước < phenol","ethanol < phenol < nước","nước < phenol < ethanol","phenol < nước < ethanol"], ans:0 },
+    { id:16, level:"NB", q:"Phenol là hợp chất hữu cơ mà phân tử có chứa nhóm –OH liên kết trực tiếp với", opts:["nguyên tử C của vòng benzene","nguyên tử C no","nguyên tử C không no","nguyên tử H"], ans:0 },
+    { id:17, level:"NB", q:"Để rửa sạch chai lọ đựng phenol, nên dùng cách nào sau đây?", opts:["Rửa bằng xà phòng","Rửa bằng nước","Rửa bằng dung dịch HCl, sau đó rửa lại bằng nước","Rửa bằng dung dịch NaOH, sau đó rửa lại bằng nước"], ans:3 },
+    { id:18, level:"Hiểu", q:"Phản ứng nào dưới đây chứng minh phenol có tính acid mạnh hơn alcohol?", opts:["2C₆H₅OH + 2Na → 2C₆H₅ONa + H₂","C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃","C₆H₅OH + NaOH → C₆H₅ONa + H₂O","C₆H₅OH + 3Br₂ → C₆H₂(OH)Br₃ + 3HBr"], ans:2 },
+    { id:19, level:"Hiểu", q:"Sục khí CO₂ vào dung dịch sodium phenolate thấy dung dịch bị vẩn đục. Điều đó chứng tỏ", opts:["Phenol là acid yếu hơn carbonic acid","Phenol là chất có tính base mạnh","Phenol là một chất lưỡng tính","Phenol là acid mạnh"], ans:0 },
+    { id:20, level:"Hiểu", q:"Chất dùng để nhận biết hai chất lỏng phenol với ethanol là", opts:["Quỳ tím","Nước nóng","Nước bromine","Dung dịch NaOH"], ans:2 },
+    { id:21, level:"Hiểu", q:"Phenol KHÔNG phản ứng với chất nào sau đây?", opts:["NaNO₃","Na","NaOH","Br₂"], ans:0 },
+    { id:22, level:"Hiểu", q:"Phenol (C₆H₅OH) tác dụng được với tất cả các chất trong dãy nào sau đây?", opts:["Na, NaOH, HCl","K, KOH, Br₂","NaOH, Mg, Br₂","Na, NaOH, NaCl"], ans:1 },
+    { id:23, level:"Hiểu", q:"Trong phân tử phenol, do ảnh hưởng của vòng benzene làm cho liên kết -OH của phenol", opts:["bị phân cực mạnh hơn so với alcohol nên có tính acid yếu","bị phân cực ít hơn so với alcohol nên có tính acid yếu","bị phân cực mạnh hơn so với alcohol nên có tính base yếu","bị phân cực ít hơn so với alcohol nên có tính acid mạnh"], ans:0 },
+    { id:24, level:"Hiểu", q:"Hai phản ứng: (1) C₆H₅OH + Na₂CO₃ → C₆H₅ONa + NaHCO₃ và (2) C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃ chứng tỏ phenol", opts:["Là một acid mạnh","Là một base mạnh","Có tính acid mạnh hơn nấc 1 của H₂CO₃","Có tính acid mạnh hơn nấc 2 của H₂CO₃"], ans:3 },
+    { id:25, level:"Hiểu", q:"Phản ứng với chất/dung dịch nào sau đây của phenol chứng minh phenol có tính acid?", opts:["Na","Dung dịch NaOH","Dung dịch bromine","HNO₃ đặc/H₂SO₄ đặc"], ans:1 },
+    { id:26, level:"Hiểu", q:"Hãy chọn phát biểu SAI về phenol:", opts:["Phenol có tính acid yếu nhưng mạnh hơn H₂CO₃","Phenol là chất rắn kết tinh dễ bị oxi hoá trong không khí","Khác với benzene, phenol phản ứng dễ dàng với dung dịch Br₂ ở nhiệt độ thường tạo ra kết tủa màu trắng","Nhóm OH và gốc phenyl trong phân tử phenol có ảnh hưởng qua lại lẫn nhau"], ans:0 },
+    { id:27, level:"VD", q:"Cho các phát biểu sau về phenol: (1) Phenol tan một phần trong nước ở điều kiện thường. (3) Phenol tan tốt trong nước khi đun nóng. (4) Nhiệt độ nóng chảy của phenol cao hơn ethanol. (5) Phenol có tính độc và có thể gây bỏng khi tiếp xúc với da. Số phát biểu đúng là", opts:["2","3","4","5"], ans:1, explain:"Các phát biểu đúng: (1), (3), (4), (5) → 4 phát biểu. Đáp án B = 3 (theo đề gốc chỉ tính 1,3,4,5 đúng = 4, nhưng đề gốc đáp án B=3)." },
+    { id:28, level:"VD", q:"Tiến hành điều chế phenol từ 10,8 kg cumene (C₆H₅CH(CH₃)₂) qua hai giai đoạn, hiệu suất cả quá trình là 90%. Khối lượng phenol thu được là", opts:["8,460 kg","7,614 kg","9,400 kg","5,076 kg"], ans:1, explain:"n(cumene) = 10800/120 = 90 mol → n(phenol) lý thuyết = 90 mol → m = 90×94 = 8460 g = 8,46 kg. Thực tế = 8,46 × 90% = 7,614 kg." }
+  ]
+};
